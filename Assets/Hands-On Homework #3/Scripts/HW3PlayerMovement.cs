@@ -53,6 +53,7 @@ public class HW3PlayerMovement : MonoBehaviour
                 {
                     SceneManager.LoadScene(nextLevel);
                     break;
+
                 }
         }
     }
