@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class HW3PlayerMovement : MonoBehaviour
 {
@@ -32,7 +33,28 @@ public class HW3PlayerMovement : MonoBehaviour
             _yVelocity = Input.GetAxis(HW3Structs.Input.vertical);
         }
 
-        
-        _rigRigidbody2D.velocity = new Vector2(_xVelocity, _yVelocity) * speed; 
+
+        _rigRigidbody2D.velocity = new Vector2(_xVelocity, _yVelocity) * speed;
+    }
+        public string nextLevel = "HW3_Scene2";
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        Debug.Log("Hit");
+
+        switch (collision.tag)
+        {
+            case "Death":
+                {
+                    string thisLevel = SceneManager.GetActiveScene().name;
+                    SceneManager.LoadScene(thisLevel);
+                    break;
+                }
+            case "Finish":
+                {
+                    SceneManager.LoadScene(nextLevel);
+                    break;
+                }
+        }
     }
 }
+

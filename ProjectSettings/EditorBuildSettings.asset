@@ -23,4 +23,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Geo_Quest/Scenes/Level_3.unity
     guid: abec85af55d0b8741816b02618312f1b
+  - enabled: 1
+    path: Assets/Hands-On Homework #3/Scenes/HW3_Scene.unity
+    guid: f75dcdb9bf8a1cd45a73fee947bce6b7
+  - enabled: 1
+    path: Assets/Hands-On Homework #3/Scenes/HW3_Scene2.unity
+    guid: e007612d9f972144aa4337ff935ad4e4
   m_configObjects: {}
